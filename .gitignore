@@ -1,0 +1,6 @@
+# Regenerated from .cache on every import (laws.generate_metadata), so these
+# are build byproducts rather than repository content. Anchored to the root so
+# a law directory of the same name would still be tracked.
+/anomalies.json
+/metadata.json
+/stats.json
